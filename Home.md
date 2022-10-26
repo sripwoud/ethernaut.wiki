@@ -8,7 +8,12 @@ The Ethernaut is a Web3/Solidity based wargame inspired from [overthewire.org](h
    ```commandline
     git clone -b forge --single-branch git@github.com:r1oga/ethernaut.git
    ```
-2. Run test for `LevelName`:
-   ```commandline
-   forge test --mc LevelName
-   ```
+2. Run tests
+   - all
+     ```commandline
+     forge test
+     ```
+   - for a specific `LevelName`:
+     ```commandline
+     forge test --mc LevelName
+     ```
