@@ -20,5 +20,5 @@ So we need to implement a malicious `price` function that:
 - returns a value lower than 100 on its second call
 
 # Security Takeaways
-- Don't let interface function unimplemented.
+- Don't let interface functions unimplemented.
 - It is unsafe to approve some action by double calling even the same view function.
