@@ -7,9 +7,9 @@
 2. Run tests
    - all
      ```commandline
-     forge test
+     forge test --silent
      ```
    - for a specific `LevelName`:
      ```commandline
-     forge test --mc LevelName
+     forge test --mc LevelName --silent
      ```
